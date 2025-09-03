@@ -1,0 +1,26 @@
+### Create account
+POST http://localhost:8080/accounts
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@example.com",
+  "balance": 500
+}
+
+### List accounts
+GET http://localhost:8080/accounts
+
+### Read account
+GET http://localhost:8080/accounts/1
+
+### Update account
+PUT http://localhost:8080/accounts/1
+Content-Type: application/json
+
+{
+  "balance": 750
+}
+
+### Delete account
+DELETE http://localhost:8080/accounts/1

@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a bug
+title: "BUG: <short title>"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: "What happened? What did you expect?"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      value: |
+        1.
+        2.
+        3.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "OS, browser, version"

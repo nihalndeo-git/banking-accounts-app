@@ -1,0 +1,47 @@
+[
+  {
+    "name": "user-story",
+    "color": "0075ca",
+    "description": "Agile story"
+  },
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Something is broken"
+  },
+  {
+    "name": "feature",
+    "color": "a2eeef",
+    "description": "New feature request"
+  },
+  {
+    "name": "enhancement",
+    "color": "a2eeef",
+    "description": "Improvement"
+  },
+  {
+    "name": "tech-debt",
+    "color": "cfd3d7",
+    "description": "Technical debt"
+  },
+  {
+    "name": "documentation",
+    "color": "0075ca",
+    "description": "Docs work"
+  },
+  {
+    "name": "P1",
+    "color": "b60205",
+    "description": "Highest priority"
+  },
+  {
+    "name": "P2",
+    "color": "d93f0b",
+    "description": "Medium priority"
+  },
+  {
+    "name": "P3",
+    "color": "0e8a16",
+    "description": "Lower priority"
+  }
+]

@@ -1,0 +1,41 @@
+name: User Story
+description: Create a user story with acceptance criteria
+title: "US: <short title>"
+labels: ["user-story"]
+body:
+  - type: input
+    id: as-a
+    attributes:
+      label: As a
+      description: Persona / role
+      placeholder: "bank customer"
+  - type: input
+    id: i-want
+    attributes:
+      label: I want
+      placeholder: "to create a new bank account"
+  - type: input
+    id: so-that
+    attributes:
+      label: So that
+      placeholder: "I can manage my funds online"
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Bullet list of verifiable outcomes (Given/When/Then preferred)
+      value: |
+        - GIVEN <state> WHEN <action> THEN <result>
+        - GIVEN <state> WHEN <action> THEN <result>
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P1
+        - P2
+        - P3
+  - type: input
+    id: story-points
+    attributes:
+      label: Story Points (1,2,3,5)

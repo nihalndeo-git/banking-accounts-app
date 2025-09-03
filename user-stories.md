@@ -1,0 +1,12 @@
+# Suggested User Stories (create these as issues)
+
+1. As a bank customer, I want to create a new account so that I can start using the service. (P1, user-story)
+2. As a bank customer, I want to view my account details so that I can see my balance and info. (P1, user-story)
+3. As a bank customer, I want to list all my accounts so that I can switch between them. (P1, user-story)
+4. As a bank customer, I want to update my email or name so that my profile stays current. (P2, user-story)
+5. As a bank customer, I want to delete an account so that I can close unused accounts. (P2, user-story)
+6. As a developer, I want CI to run tests on every PR so that code quality is ensured. (P1, tech-debt)
+7. As a DevOps engineer, I want the app containerized so that it can run consistently. (P1, feature)
+8. As a DevOps engineer, I want a Kubernetes deployment so that the app can scale. (P2, feature)
+9. As a security analyst, I want code scanning enabled so that vulnerabilities are surfaced. (P3, documentation)
+10. As a release manager, I want a Tekton pipeline so that I can view pipeline runs and logs. (P2, feature)
